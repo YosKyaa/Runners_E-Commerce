@@ -55,7 +55,7 @@ class ProductController extends Controller
             'is_featured' => 'sometimes|in:1',
             'status' => 'required|in:active,inactive',
             'condition' => 'required|in:default,new,hot',
-            'price' => 'required|numeric',
+           'price' => ['required', 'numeric', 'min:1'],
             'discount' => 'nullable|numeric',
         ]);
 
